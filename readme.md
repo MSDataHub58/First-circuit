@@ -29,5 +29,5 @@ My first electronics project built and simulated in **Tinkercad Circuits**, feat
 * Design a custom 3D-printed enclosure for the board.
 
 ## Author
-* **Shabi** ([@MSDataHub58](https://github.com/MSDataHub58))
+* **Shabi** 
 * Built with Tinkercad Circuits 
